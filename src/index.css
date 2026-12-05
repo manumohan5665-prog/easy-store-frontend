@@ -1,0 +1,101 @@
+nav[aria-label="Main navigation"] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    padding: 0.75rem 1rem;
+}
+
+nav[aria-label="Main navigation"] a,
+nav[aria-label="Main navigation"] button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.product-grid>li {
+    display: grid;
+    gap: 0.5rem;
+    align-content: start;
+    padding: 1rem;
+    border: 1px solid #b8b8b8;
+    border-radius: 0.75rem;
+    overflow-wrap: anywhere;
+}
+
+main {
+    width: min(100%, 70rem);
+    box-sizing: border-box;
+    margin-inline: auto;
+    padding: 1rem;
+}
+
+main form {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 30rem;
+}
+
+main form label {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+main form input,
+main form textarea {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0.5rem 0.75rem;
+    font: inherit;
+}
+
+main form textarea {
+    min-height: 7rem;
+    resize: vertical;
+}
+
+main form button {
+    justify-self: start;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    font: inherit;
+}
+
+nav[aria-label="Main navigation"] {
+    background: #172554;
+    padding: 0.75rem clamp(1rem, 4vw, 3rem);
+}
+
+nav[aria-label="Main navigation"] a,
+nav[aria-label="Main navigation"] button {
+    padding-inline: 0.75rem;
+    border-radius: 0.5rem;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav[aria-label="Main navigation"] button {
+    background: transparent;
+    border: 1px solid #94a3b8;
+}
+
+nav[aria-label="Main navigation"] a:hover,
+nav[aria-label="Main navigation"] button:hover {
+    background: #263a70;
+}
+
+nav[aria-label="Main navigation"] :focus-visible {
+    outline: 2px solid #bfdbfe;
+    outline-offset: 2px;
+}
